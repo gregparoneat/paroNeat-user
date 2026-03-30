@@ -1,0 +1,242 @@
+{
+  "project_info": {
+    "project_number": "46021606453",
+    "project_id": "deli-delivery-16e5d",
+    "storage_bucket": "deli-delivery-16e5d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46021606453:android:335f6d8821622289f3857c",
+        "android_client_info": {
+          "package_name": "com.dcodax.greg.mart"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46021606453-io5kte27jtjkf6831eqtpbdvmq0d3svi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1UJS8dN-FJREy-_IkJ8unfG5sCfvYNRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46021606453-8o8u1hbtkd18tn2b4n3n6fnqvis1q6hl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "46021606453-49pmfnces3verhisimb4d84lbf7q2btg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dcodax.paroneatstore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46021606453:android:23a46369f30d197ff3857c",
+        "android_client_info": {
+          "package_name": "com.dcodax.greg_delivery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46021606453-io5kte27jtjkf6831eqtpbdvmq0d3svi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1UJS8dN-FJREy-_IkJ8unfG5sCfvYNRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46021606453-8o8u1hbtkd18tn2b4n3n6fnqvis1q6hl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "46021606453-49pmfnces3verhisimb4d84lbf7q2btg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dcodax.paroneatstore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46021606453:android:b537f2bf7d4026b1f3857c",
+        "android_client_info": {
+          "package_name": "com.dcodax.greg_store"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46021606453-io5kte27jtjkf6831eqtpbdvmq0d3svi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1UJS8dN-FJREy-_IkJ8unfG5sCfvYNRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46021606453-8o8u1hbtkd18tn2b4n3n6fnqvis1q6hl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "46021606453-49pmfnces3verhisimb4d84lbf7q2btg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dcodax.paroneatstore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46021606453:android:a2ba9e0fbfb9aed0f3857c",
+        "android_client_info": {
+          "package_name": "com.dcodax.paroneat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46021606453-4v80ksggpk35nh5kdn712o4a3ur59vr3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dcodax.paroneat",
+            "certificate_hash": "e612a9b6cee84823fc4ddb586f76e69c875d8420"
+          }
+        },
+        {
+          "client_id": "46021606453-enup4b9bfr3dcuv41frrlsna6tfb9icn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dcodax.paroneat",
+            "certificate_hash": "a1b838f40a3ef7bd71308c595cbf3bed2069e7b9"
+          }
+        },
+        {
+          "client_id": "46021606453-io5kte27jtjkf6831eqtpbdvmq0d3svi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1UJS8dN-FJREy-_IkJ8unfG5sCfvYNRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46021606453-8o8u1hbtkd18tn2b4n3n6fnqvis1q6hl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "46021606453-49pmfnces3verhisimb4d84lbf7q2btg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dcodax.paroneatstore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46021606453:android:ed02d4760b211420f3857c",
+        "android_client_info": {
+          "package_name": "com.dcodax.paroneatdriver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46021606453-io5kte27jtjkf6831eqtpbdvmq0d3svi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1UJS8dN-FJREy-_IkJ8unfG5sCfvYNRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46021606453-8o8u1hbtkd18tn2b4n3n6fnqvis1q6hl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "46021606453-49pmfnces3verhisimb4d84lbf7q2btg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dcodax.paroneatstore"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:46021606453:android:9073e437792dcc0ef3857c",
+        "android_client_info": {
+          "package_name": "com.dcodax.paroneatstore"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "46021606453-io5kte27jtjkf6831eqtpbdvmq0d3svi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1UJS8dN-FJREy-_IkJ8unfG5sCfvYNRM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "46021606453-8o8u1hbtkd18tn2b4n3n6fnqvis1q6hl.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "46021606453-49pmfnces3verhisimb4d84lbf7q2btg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dcodax.paroneatstore"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
